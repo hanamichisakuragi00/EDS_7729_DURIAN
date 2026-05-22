@@ -1,0 +1,5 @@
+pandas
+numpy
+plotly
+scipy
+kaleido  # Required for saving static Plotly images
